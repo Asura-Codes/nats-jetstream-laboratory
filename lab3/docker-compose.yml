@@ -1,0 +1,9 @@
+services:
+  nats:
+    image: nats:2.12.3
+    ports:
+      - "4222:4222" # Client connections
+      - "8222:8222" # HTTP monitoring
+    volumes:
+      - ./nats-server/jetstream.conf:/etc/nats/jetstream.conf
+    command: "-js -c /etc/nats/jetstream.conf"
