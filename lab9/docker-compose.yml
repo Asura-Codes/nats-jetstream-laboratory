@@ -1,0 +1,30 @@
+services:
+  n1:
+    image: nats:2.12.3
+    container_name: n1
+    ports:
+      - "4222:4222"
+      - "8221:8222"
+    volumes:
+      - ./nats-server/n1.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"
+
+  n2:
+    image: nats:2.12.3
+    container_name: n2
+    ports:
+      - "4223:4222"
+      - "8222:8222"
+    volumes:
+      - ./nats-server/n2.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"
+
+  n3:
+    image: nats:2.12.3
+    container_name: n3
+    ports:
+      - "4224:4222"
+      - "8223:8222"
+    volumes:
+      - ./nats-server/n3.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"

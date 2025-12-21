@@ -1,0 +1,19 @@
+services:
+  nyc:
+    image: nats:2.12.3
+    container_name: nyc
+    ports:
+      - "4222:4222" # Client port for NYC
+      # Gateway port 7222 is internal-only usually, but can be exposed if needed.
+    volumes:
+      - ./nats-server/nyc.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"
+
+  lon:
+    image: nats:2.12.3
+    container_name: lon
+    ports:
+      - "5222:4222" # Client port for LON
+    volumes:
+      - ./nats-server/lon.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"
