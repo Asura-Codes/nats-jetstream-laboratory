@@ -1,0 +1,14 @@
+# Programs built by the labs
+*.exe
+
+# Output of the labs
+out/
+lab25/db.json
+
+# Certificates, keys and credentials created by the labs
+certs/
+*.pem
+*.jwt
+*.creds
+resolver/
+resolver.conf
