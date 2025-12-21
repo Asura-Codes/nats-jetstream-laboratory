@@ -1,0 +1,19 @@
+services:
+  hub:
+    image: nats:2.12.3
+    container_name: hub
+    ports:
+      - "4222:4222"
+      - "7422:7422"
+    volumes:
+      - ./nats-server/hub.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"
+
+  leaf:
+    image: nats:2.12.3
+    container_name: leaf
+    ports:
+      - "4223:4222"
+    volumes:
+      - ./nats-server/leaf.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"
