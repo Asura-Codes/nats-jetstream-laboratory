@@ -1,0 +1,10 @@
+services:
+  nats:
+    image: nats:2.12.3
+    container_name: nats-lab1
+    ports:
+      - "4222:4222"
+      - "8222:8222"
+    volumes:
+      - ./nats-server/jetstream.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"
