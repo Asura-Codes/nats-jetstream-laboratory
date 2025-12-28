@@ -1,0 +1,9 @@
+services:
+  nats:
+    image: nats:2.12.3
+    ports:
+      - "4443:4222" # Map external 4443 to internal 4222 (which is TLS enabled)
+    volumes:
+      - ./nats-server/tls.conf:/etc/nats/nats.conf
+      - ./certs:/etc/nats/certs
+    command: "-c /etc/nats/nats.conf"
