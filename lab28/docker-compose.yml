@@ -1,0 +1,20 @@
+services:
+  nats-east:
+    image: nats:2.12.3
+    container_name: nats-east
+    ports:
+      - "4222:4222"
+    volumes:
+      - ./nats-server/east.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"
+
+  nats-west:
+    image: nats:2.12.3
+    container_name: nats-west
+    ports:
+      - "4224:4222"
+    volumes:
+      - ./nats-server/west.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"
+    depends_on:
+      - nats-east
