@@ -1,0 +1,10 @@
+services:
+  nats:
+    image: nats:2.12.3
+    ports:
+      - "4222:4222"
+    volumes:
+      - ./resolver.conf:/etc/nats/nats.conf
+      - ./operator.jwt:/etc/nats/operator.jwt
+      - ./resolver:/etc/nats/jwt # Mount the directory containing {AccountID}.jwt
+    command: "-c /etc/nats/nats.conf"
