@@ -1,0 +1,425 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Lab 01: Run",
+      "detail": "Start a server and connect",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab1"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 02: Run",
+      "detail": "Publish and subscribe",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab2"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 03: Run",
+      "detail": "Store messages and skip duplicates",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab3"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 04: Run",
+      "detail": "Share work between workers",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab4"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 05: Run",
+      "detail": "Change settings while a program runs",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab5"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 06: Run",
+      "detail": "Store files",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab6"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 07: Run",
+      "detail": "Build a small service",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab7"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 08: Run",
+      "detail": "Users and permissions",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab8"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 09: Run",
+      "detail": "Survive the loss of a server",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab9"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 10: Run",
+      "detail": "Connect two regions",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab10"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 11: Run",
+      "detail": "A device that works offline",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab11"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 12: Run",
+      "detail": "Choose a leader",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab12"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 13: Run",
+      "detail": "Collect data from branches",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab13"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 14: Run",
+      "detail": "Watch the server",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab14"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 15: Run",
+      "detail": "Encrypt the connection",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab15"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 16: Run",
+      "detail": "Read from a copy",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab16"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 17: Run",
+      "detail": "A server inside your program",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab17"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 18: Run",
+      "detail": "Users without a password list",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab18"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 19: Run",
+      "detail": "Receive MQTT messages",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab19"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 20: Run",
+      "detail": "Calculate a balance from events",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab20"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 21: Run",
+      "detail": "Share a service between accounts",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab21"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 22: Run",
+      "detail": "Copy a stream to three servers",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab22"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 23: Run",
+      "detail": "NATS in the browser",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab23"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 24: Run",
+      "detail": "Follow an order through two programs",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab24"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 25: Run",
+      "detail": "Save data and event together",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab25"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 26: Run",
+      "detail": "Undo a booking that failed halfway",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab26"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 27: Run",
+      "detail": "Divide data between servers",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab27"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 28: Run",
+      "detail": "Continue at a second site",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab28"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 29: Run",
+      "detail": "Create resources for new customers",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab29"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "Lab 30: Run",
+      "detail": "Send again without a duplicate",
+      "type": "shell",
+      "command": "pwsh -NoProfile -File run.ps1",
+      "options": {
+        "cwd": "${workspaceFolder}/lab30"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "shared",
+        "clear": true
+      }
+    }
+  ]
+}
