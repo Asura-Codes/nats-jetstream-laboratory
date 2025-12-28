@@ -1,0 +1,11 @@
+services:
+  nats:
+    image: nats:2.12.3
+    ports:
+      - "4222:4222"
+
+  jaeger:
+    image: jaegertracing/jaeger:2.13.0
+    ports:
+      - "16686:16686" # UI
+      - "4318:4318"   # OTLP HTTP

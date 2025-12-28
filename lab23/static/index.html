@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NATS Edge Dashboard</title>
+    <script type="module">
+        import { wsconnect } from "https://cdn.jsdelivr.net/npm/@nats-io/nats-core@3.3.0/+esm";
+
+        const logDiv = document.getElementById("log");
+
+        // Text nodes, not innerHTML: a message must never run as HTML.
+        function print(text) {
+            const line = document.createElement("div");
+            line.textContent = text;
+            logDiv.append(line);
+            logDiv.scrollTop = logDiv.scrollHeight;
+        }
+
+        async function init() {
+            print("Connecting to ws://localhost:9222...");
+
+            try {
+                // Connect to NATS via WebSockets
+                const nc = await wsconnect({ servers: ["ws://localhost:9222"] });
+                print("Connected. Subscribing to 'updates.time'...");
+
+                // Subscribe
+                const sub = nc.subscribe("updates.time");
+                for await (const m of sub) {
+                    print(`[RECEIVED] ${m.string()}`);
+                }
+            } catch (err) {
+                print(`Error: ${err.message}`);
+            }
+        }
+
+        init();
+    </script>
+    <style>
+        body { font-family: monospace; background: #222; color: #0f0; padding: 20px; }
+        #log { border: 1px solid #444; height: 300px; overflow-y: scroll; padding: 10px; background: #000; }
+    </style>
+</head>
+<body>
+    <h1>NATS Edge Gateway</h1>
+    <div id="log"></div>
+</body>
+</html>

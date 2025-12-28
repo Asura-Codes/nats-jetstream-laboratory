@@ -1,0 +1,9 @@
+services:
+  nats:
+    image: nats:2.12.3
+    ports:
+      - "4222:4222"
+      - "9222:9222" # WebSocket Port
+    volumes:
+      - ./nats-server/websocket.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"
