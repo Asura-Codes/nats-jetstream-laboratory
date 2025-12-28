@@ -1,0 +1,10 @@
+services:
+  nats:
+    image: nats:2.12.3
+    container_name: lab29-nats
+    ports:
+      - "4222:4222"
+      - "8222:8222"
+    volumes:
+      - ./nats-server/nats.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"
