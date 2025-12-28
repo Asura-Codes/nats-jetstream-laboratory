@@ -1,0 +1,9 @@
+services:
+  nats:
+    image: nats:2.12.3
+    ports:
+      - "4222:4222" # NATS
+      - "1883:1883" # MQTT
+    volumes:
+      - ./nats-server/mqtt.conf:/etc/nats/nats.conf
+    command: "-c /etc/nats/nats.conf"
